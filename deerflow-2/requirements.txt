@@ -1,0 +1,2 @@
+# DeerFlow 2.0 demo — standard library only, no extra installs needed
+# The real DeerFlow framework: pip install deer-flow (or clone from GitHub)
